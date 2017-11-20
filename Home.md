@@ -2,13 +2,18 @@
 
 ## Install MQTT Server
 wget https://archive.apache.org/dist/activemq/5.15.0/apache-activemq-5.15.0-bin.tar.gz
+
 tar zxvf apache-activemq-5.15.2-bin.tar.gz 
+
 cd apache-activemq-5.15.2/bin
+
 chmod 755 activemq
+
 ./activemq start
 
 ### Change the admin password
 cd conf/
+
 vi conf/jetty-realm.properties
 
 ### Verify the ports
@@ -16,6 +21,7 @@ vi activemq.xml
 
 ### Start the server
 cd ../bin
+
 ./activemq start
 
 
