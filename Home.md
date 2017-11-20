@@ -1,16 +1,16 @@
 # Welcome to the mqtt wiki!
 
 ## GPIO for RPI
-npm install rpi-gpio
+`npm install rpi-gpio`
 
 ## Install MQTT module for NodeJS
-npm install mqtt --save
+`npm install mqtt --save`
 
 ## Install MYSQL module for NodeJS
-npm install mysql
+`npm install mysql`
 
 ## Install PM2 module for NodeJS
-sudo npm install pm2 -g
+`sudo npm install pm2 -g`
 
 http://pm2.io/
 
