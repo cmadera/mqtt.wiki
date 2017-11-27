@@ -5,14 +5,14 @@ wget https://archive.apache.org/dist/activemq/5.15.0/apache-activemq-5.15.0-bin.
 
 tar zxvf apache-activemq-5.15.2-bin.tar.gz 
 
-cd apache-activemq-5.15.2/bin
+cd ~/apache-activemq-5.15.2/bin
 
 chmod 755 activemq
 
 ./activemq start
 
 ### Change the admin password
-cd conf/
+cd cd ~/apache-activemq-5.15.2/conf/
 
 vi conf/jetty-realm.properties
 
@@ -20,7 +20,7 @@ vi conf/jetty-realm.properties
 vi activemq.xml 
 
 ### Start the server
-cd ../bin
+cd cd ~/apache-activemq-5.15.2/bin
 
 ./activemq start
 
@@ -41,3 +41,8 @@ http://pm2.io/
 SELECT DATE_FORMAT(dt, "%Y%m%d%k") hora, nm_topic,  min(vl_message) mini, max(vl_message) maxi, format(avg(vl_message),2) avgi 
   FROM measures
  group by nm_topic, DATE_FORMAT(dt, "%Y%m%d%k") 
+
+### Json
+https://stackoverflow.com/questions/44990517/displaying-json-data-in-chartjs
+
+https://www.codementor.io/codementorteam/how-to-use-json-files-in-node-js-85hndqt32
