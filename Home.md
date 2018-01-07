@@ -12,15 +12,15 @@ chmod 755 activemq
 ./activemq start
 
 ### Change the admin password
-cd cd ~/apache-activemq-5.15.2/conf/
+cd ~/apache-activemq-5.15.2/conf/
 
 vi conf/jetty-realm.properties
 
-### Verify the ports
+### Verify ports
 vi activemq.xml 
 
 ### Start the server
-cd cd ~/apache-activemq-5.15.2/bin
+cd ~/apache-activemq-5.15.2/bin
 
 ./activemq start
 
