@@ -15,9 +15,7 @@ chmod 755 activemq
 ./activemq start
 
 ### Change the admin password
-cd ~/apache-activemq-5.15.2/conf/
-
-vi conf/jetty-realm.properties
+vi ~/apache-activemq-5.15.2/conf/jetty-realm.properties
 
 ### Verify ports
 vi activemq.xml 
