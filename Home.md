@@ -18,7 +18,7 @@ chmod 755 activemq
 vi ~/apache-activemq-5.15.2/conf/jetty-realm.properties
 
 ### Verify ports
-vi activemq.xml 
+vi ~/apache-activemq-5.15.2/conf/activemq.xml 
 
 ### Start the server
 cd ~/apache-activemq-5.15.2/bin
