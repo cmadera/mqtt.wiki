@@ -4,7 +4,7 @@
 apt-get install default-jre
 
 ## Install MQTT Server
-wget https://archive.apache.org/dist/activemq/5.15.0/apache-activemq-5.15.0-bin.tar.gz
+wget https://archive.apache.org/dist/activemq/5.15.2/apache-activemq-5.15.2-bin.tar.gz
 
 tar zxvf apache-activemq-5.15.2-bin.tar.gz 
 
