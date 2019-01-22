@@ -1,7 +1,10 @@
 # Welcome to the MQTT wiki!
 
 ## Install Java JRE
+### Ubuntu
 apt-get install default-jre
+### CentOS
+yum install java-1.8.0-openjdk
 
 ## Install MQTT Server
 wget https://archive.apache.org/dist/activemq/5.15.2/apache-activemq-5.15.2-bin.tar.gz
