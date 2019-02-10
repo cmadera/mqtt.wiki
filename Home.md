@@ -1,19 +1,10 @@
 # Welcome to the MQTT wiki!
 
-
-## Configure MySql on CentOS
-```
-   sudo yum install wget
-   wget http://repo.mysql.com/mysql-community-release-el7-5.noarch.rpm
-   sudo rpm -ivh mysql-community-release-el7-5.noarch.rpm
-   sudo yum update
-   sudo yum install mysql-server
-   sudo systemctl start mysqld
-   sudo mysql_secure_installation
-   mysql -u root -p
-```
-## Configure Timezone
+1. [Install MQTT-Server](https://github.com/cmadera/mqtt/wiki/MQTT-Server)
+2. [Configure MySql on CentOS](https://github.com/cmadera/mqtt/wiki/Configure-MySql-on-CentOS)
+3. Configure Timezone
 `timedatectl set-timezone America/Sao_Paulo`
+
 
 ## Configure Storage 
 ### Install MQTT module for NodeJS
