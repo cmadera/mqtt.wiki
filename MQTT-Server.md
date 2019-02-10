@@ -1,4 +1,3 @@
-# Install MQTT Server (apache-activemq)
 
 ## Install Java JRE
 ### Ubuntu
