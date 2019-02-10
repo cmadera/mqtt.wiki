@@ -37,6 +37,8 @@ cd ~/apache-activemq-5.15.2/bin
    sudo mysql_secure_installation
    mysql -u root -p
 ```
+## Configure Timezone
+`timedatectl set-timezone America/Sao_Paulo`
 
 ## Configure Storage 
 ### Install MQTT module for NodeJS
